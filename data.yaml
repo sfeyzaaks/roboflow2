@@ -1,0 +1,13 @@
+train: train/images
+val: valid/images
+test: test/images
+
+nc: 1
+names: ['shoes']
+
+roboflow:
+  workspace: object-detection-qdmal
+  project: segmentasyon-jlppr
+  version: 1
+  license: Public Domain
+  url: https://universe.roboflow.com/object-detection-qdmal/segmentasyon-jlppr/dataset/1
